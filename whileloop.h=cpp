@@ -1,0 +1,9 @@
+void setup(){
+    serial.begin(9600):
+    int i = 10;
+    while (i >0)
+    {
+        serial.println(i);
+        i--; 
+    }   
+}
